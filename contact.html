@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Paul's Council</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="council-logo">
+                    <h1>Paul's Council</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="https://onecareconnect.paulscouncil.com/" class="login-btn" target="_blank" rel="noopener">
+                        <i class="fas fa-user-shield"></i>
+                        Social Worker Login
+                    </a>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li class="active"><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p class="page-intro">We're here to help. Find the best way to get in touch with Paul's Council.</p>
+            
+            <div class="contact-container">
+                <div class="contact-methods">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>Main Switchboard: <strong>01234 567890</strong></p>
+                        <p>Emergency Out of Hours: <strong>0800 123 4567</strong></p>
+                        <p>Monday to Friday, 8:30 AM - 5:30 PM</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>General Enquiries: <a href="mailto:info@paulscouncil.com">info@paulscouncil.com</a></p>
+                        <p>Housing: <a href="mailto:housing@paulscouncil.com">housing@paulscouncil.com</a></p>
+                        <p>Council Tax: <a href="mailto:counciltax@paulscouncil.com">counciltax@paulscouncil.com</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Visit Us</h3>
+                        <address>
+                            Paul's Council Offices<br>
+                            123 Council Street<br>
+                            City, PC1 2AB
+                        </address>
+                        <p>Opening Hours: Monday to Friday, 9:00 AM - 5:00 PM</p>
+                        <a href="#map" class="btn btn-small">View on Map</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="required">*</span></label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Enquiry</option>
+                                <option value="housing">Housing</option>
+                                <option value="council-tax">Council Tax</option>
+                                <option value="waste">Waste & Recycling</option>
+                                <option value="parking">Parking</option>
+                                <option value="planning">Planning & Building Control</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="#" target="_blank">privacy policy</a> and consent to my data being stored and used in accordance with the policy.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">How do I report a missed bin collection?<i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>You can report a missed bin collection using our <a href="#">online form</a> or by calling our Waste Services team on 01234 567891. Please wait until after 4 PM on your collection day to report a missed collection.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">How do I apply for council housing?<i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>To apply for council housing, you'll need to register on our <a href="#">Housing Register</a>. Once registered, you can bid on available properties. For more information, visit our <a href="services.html">Housing Services</a> page.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">Where can I find information about council tax?<i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>You can find comprehensive information about council tax, including how to pay, discounts, and exemptions, on our <a href="#">Council Tax</a> page. You can also manage your account online through our <a href="#">self-service portal</a>.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">How do I report a problem with a road or pavement?<i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>You can report issues like potholes, broken street lights, or damaged pavements using our <a href="#">Report It</a> tool. For emergencies outside office hours, please call our emergency number 0800 123 4567.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center" style="margin-top: 2rem;">
+                    <a href="#" class="btn btn-outline">View All FAQs</a>
+                </div>
+            </div>
+
+            <div class="map-container" id="map">
+                <h2>Find Us</h2>
+                <div id="leaflet-map" class="leaflet-map" aria-label="Map showing Paul's Council offices"></div>
+                <div class="map-actions">
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=53.45%2C-2.73" target="_blank" rel="noopener" class="btn btn-small"><i class="fas fa-directions"></i> Get Directions</a>
+                    <a href="#" class="btn btn-small"><i class="fas fa-download"></i> Download Visitor Guide</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Paul's Council</p>
+                    <p>123 Council Street</p>
+                    <p>City, PC1 2AB</p>
+                    <p>Email: info@paulscouncil.com</p>
+                    <p>Phone: 01234 567890</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Paul's Council. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Accessibility</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+      (function() {
+        const mapContainer = document.getElementById('leaflet-map');
+        if (!mapContainer) return;
+        // Paul's Council fictional office coordinates (approx. St Helens area)
+        const officeLat = 53.45;
+        const officeLng = -2.73;
+
+        const map = L.map('leaflet-map', { scrollWheelZoom: false }).setView([officeLat, officeLng], 13);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+        // Multiple council facilities
+        const facilities = [
+          { name: "Paul's Council Offices", lat: 53.45,  lng: -2.73,  address: "123 Council Street, PC1 2AB", type: "office" },
+          { name: "Paul's Community Centre", lat: 53.455, lng: -2.720, address: "1 Community Way, PC1 3CD",    type: "community" },
+          { name: "Recycling & Waste Centre", lat: 53.442, lng: -2.740, address: "45 Green Lane, PC2 4EF",      type: "recycling" },
+          { name: "Leisure & Sports Hub",     lat: 53.460, lng: -2.735, address: "8 Riverside Dr, PC3 5GH",     type: "leisure" },
+          { name: "Central Library",          lat: 53.448, lng: -2.715, address: "2 Knowledge Rd, PC4 6JK",     type: "library" }
+        ];
+
+        const markers = facilities.map(f => {
+          const popup = `<strong>${f.name}</strong><br>${f.address}`;
+          return L.marker([f.lat, f.lng]).bindPopup(popup);
+        });
+
+        const group = L.layerGroup(markers).addTo(map);
+        try {
+          const bounds = L.featureGroup(markers).getBounds();
+          if (bounds.isValid()) {
+            map.fitBounds(bounds, { padding: [20, 20] });
+          }
+        } catch(e) {
+          // fallback to the office location if bounds calculation fails
+          map.setView([officeLat, officeLng], 13);
+        }
+
+        // Ensure the map renders correctly if the element was previously hidden
+        setTimeout(function(){ map.invalidateSize(); }, 0);
+      })();
+    </script>
+</body>
+</html>

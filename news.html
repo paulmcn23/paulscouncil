@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - Paul's Council</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="council-logo">
+                    <h1>Paul's Council</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="https://onecareconnect.paulscouncil.com/" class="login-btn" target="_blank" rel="noopener">
+                        <i class="fas fa-user-shield"></i>
+                        Social Worker Login
+                    </a>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li class="active"><a href="news.html">News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1>News & Updates</h1>
+            <p class="page-intro">Stay informed with the latest news, announcements, and updates from Paul's Council.</p>
+            
+            <div class="news-filters">
+                <div class="filter-group">
+                    <label for="category">Category:</label>
+                    <select id="category">
+                        <option value="all">All Categories</option>
+                        <option value="announcements">Announcements</option>
+                        <option value="events">Events</option>
+                        <option value="consultations">Consultations</option>
+                        <option value="roadworks">Roadworks</option>
+                        <option value="community">Community</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="month">Month:</label>
+                    <select id="month">
+                        <option value="all">All Months</option>
+                        <option value="september">September 2025</option>
+                        <option value="august">August 2025</option>
+                        <option value="july">July 2025</option>
+                        <option value="june">June 2025</option>
+                    </select>
+                </div>
+                <button class="btn">Apply Filters</button>
+            </div>
+
+            <div class="news-listing">
+                <article class="news-item featured" id="community-center">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="New Community Center">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Announcements</span>
+                            <span class="news-date">17 SEP 2025</span>
+                        </div>
+                        <h2>New Community Center Opens Its Doors</h2>
+                        <p class="news-excerpt">The much-anticipated Paul's Community Center officially opened today, offering state-of-the-art facilities for residents of all ages. The £5 million facility includes a sports hall, meeting rooms, and a café.</p>
+                        <p>"This center represents our commitment to community development and social inclusion," said Council Leader Jane Smith during the opening ceremony. "It's a space where people can come together, learn new skills, and build stronger communities."</p>
+                        <p>The center will offer various programs including fitness classes, youth clubs, adult education courses, and community events. Special opening week activities include free taster sessions and guided tours.</p>
+                        <p>Operating hours are 8:00 AM to 10:00 PM Monday to Saturday, and 10:00 AM to 6:00 PM on Sundays. Membership options are available, with discounts for residents, students, and seniors.</p>
+                        <a href="#" class="btn btn-outline">Read more</a>
+                    </div>
+                </article>
+
+                <article class="news-item" id="road-works">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Road Works">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Roadworks</span>
+                            <span class="news-date">15 SEP 2025</span>
+                        </div>
+                        <h2>Major Road Improvement Scheme Begins Next Week</h2>
+                        <p class="news-excerpt">A £2.3 million road improvement project will begin on Main Street next Monday, September 22nd. The works are expected to last 12 weeks and will include resurfacing, improved pedestrian crossings, and new cycle lanes.</p>
+                        <p>During the works, temporary traffic lights and diversions will be in place. Motorists are advised to allow extra time for their journeys or consider alternative routes. Local businesses will remain open as usual, with signed pedestrian access maintained throughout the works.</p>
+                        <p>The project is part of our ongoing commitment to improve transport infrastructure and promote sustainable travel options.</p>
+                        <a href="#" class="btn btn-outline">Read more</a>
+                    </div>
+                </article>
+
+                <article class="news-item">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Recycling Initiative">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Environment</span>
+                            <span class="news-date">10 SEP 2025</span>
+                        </div>
+                        <h2>New Recycling Initiative Launches Across the Borough</h2>
+                        <p class="news-excerpt">Paul's Council has launched a new recycling initiative aimed at increasing recycling rates and reducing waste sent to landfill. The program includes expanded collection services and educational campaigns.</p>
+                        <a href="#" class="btn btn-outline">Read more</a>
+                    </div>
+                </article>
+
+                <article class="news-item">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Housing Development">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Housing</span>
+                            <span class="news-date">5 SEP 2025</span>
+                        </div>
+                        <h2>Planning Permission Granted for New Affordable Housing Development</h2>
+                        <p class="news-excerpt">The council has approved plans for a new development of 150 affordable homes on the site of the former industrial estate. The project is expected to be completed by late 2026.</p>
+                        <a href="#" class="btn btn-outline">Read more</a>
+                    </div>
+                </article>
+
+                <article class="news-item">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Community Event">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Events</span>
+                            <span class="news-date">1 SEP 2025</span>
+                        </div>
+                        <h2>Annual Community Festival Returns This Weekend</h2>
+                        <p class="news-excerpt">The popular Paul's Community Festival returns this weekend with a packed program of music, food, and activities for all ages. The free event takes place in Central Park from 11 AM to 8 PM on both Saturday and Sunday.</p>
+                        <a href="#" class="btn btn-outline">Read more</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">4</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <div class="newsletter-signup">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our newsletter to receive the latest news and updates directly to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+                <p class="small-text">By subscribing, you agree to our Privacy Policy and consent to receive updates from our company.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Paul's Council</p>
+                    <p>123 Council Street</p>
+                    <p>City, PC1 2AB</p>
+                    <p>Email: info@paulscouncil.com</p>
+                    <p>Phone: 01234 567890</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Paul's Council. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Accessibility</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
